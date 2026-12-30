@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects · Souheil Jadallah's F2026 Co-op Report</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="progress"></div>
+
+  <header class="site-header">
+    <nav class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">SJ</span>
+        <span>F2026 Co-op Report<small>Souheil Jadallah</small></span>
+      </a>
+      <button class="menu-btn" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="data.html">My Term in Data</a></li>
+        <li><a href="goals.html">Goals</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero small">
+    <div class="container">
+      <span class="eyebrow anim">Projects</span>
+      <h1 class="anim a2">What I built this term</h1>
+      <p class="lead anim a3">Each project follows the same story: the problem, what I did, and what changed. Screenshots use cleaned-up or sample data.</p>
+    </div>
+    <div class="road"></div>
+  </section>
+
+  <section>
+    <div class="container content" style="max-width:960px">
+
+      <article class="block reveal">
+        <h3><span class="num-badge">1</span> AMB Allocations</h3>
+        <div class="tags"><span class="tag">SharePoint</span><span class="tag">Power Automate</span></div>
+        <div class="row"><span class="label">Problem:</span> People across the ministry didn't have one place to learn what our team offers, so questions came to us directly even when a quick overview would have answered them. The Allocation Working Group also needed one place to keep allocation decisions, plans, discussions and materials, so everyone could work from the same up-to-date information.</div>
+        <div class="row"><span class="label">What I did:</span> I built a SharePoint site with two parts. The first is a ministry-wide information hub that explains our services, shares resources and educational videos, and tells people how to reach us when they need more. The second is a space for working group members that holds allocation decisions, plans, discussions, materials and upcoming events.</div>
+        <div class="row"><span class="label">Result:</span> The ministry now has one first stop for asset management information, and the working group has a transparent central hub for allocation work.</div>
+      </article>
+
+      <article class="block reveal">
+        <h3><span class="num-badge">2</span> MSHO Exemptions</h3>
+        <div class="tags"><span class="tag">SharePoint</span><span class="tag">Power Automate</span><span class="tag">Power BI</span></div>
+        <div class="row"><span class="label">Problem:</span> Ministries needed a clear way to request exemptions for road projects. Our team needed to track every request and its due dates without entering data by hand, missing deadlines, or digging through a list to see where things stood.</div>
+        <div class="row"><span class="label">What I did:</span> I built a SharePoint site with an online request form and automated the process from start to finish:
+          <ul>
+            <li><strong>Intake:</strong> When a ministry submits a request, Power Automate sends a confirmation email, reads the application, and files it in the right place. Its details go into a SharePoint list and its documents go into a document library.</li>
+            <li><strong>Deadline reminders:</strong> Two scheduled flows check the list for upcoming due dates and send reminder emails before each deadline.</li>
+            <li><strong>Live dashboard:</strong> I connected Power BI to the SharePoint list and built visuals showing request status, counts by ministry and upcoming due dates. The dashboard refreshes automatically as new requests come in.</li>
+          </ul>
+        </div>
+        <div class="row"><span class="label">Result:</span> Requests are logged and filed automatically, applicants get instant confirmation, reminders go out without anyone watching the calendar, and the team can see the status of every exemption request at a glance.</div>
+      </article>
+
+      <article class="block reveal">
+        <h3><span class="num-badge">★</span> Day-to-day responsibilities</h3>
+        <p>Alongside my two main projects, I supported the team's everyday SharePoint and Power Platform work:</p>
+        <div class="grid-cards" style="margin-top:20px">
+          <div class="card"><h3>Site creation</h3><p>Building new SharePoint sites and pages for teams across the Ministry of Transportation.</p></div>
+          <div class="card"><h3>Permissions management</h3><p>Setting up and maintaining access so the right people can view and edit the right content.</p></div>
+          <div class="card"><h3>Client support</h3><p>Responding to staff requests, troubleshooting issues, and guiding users through SharePoint, Power Automate and Power BI.</p></div>
+          <div class="card"><h3>Data migration</h3><p>Moving legacy spreadsheets into SharePoint lists and document libraries.</p></div>
+          <div class="card" style="grid-column:1/-1"><h3>Flow and dashboard maintenance</h3><p>Fixing and updating existing Power Automate flows and Power BI dashboards.</p></div>
+        </div>
+      </article>
+
+      <div class="pull reveal">
+        <p><strong>The hardest part:</strong> Getting Power Automate to read each application and file it in the right list and library every time.</p>
+        <p><strong>What I'm proudest of:</strong> Building the MSHO process from start to finish, so a request goes from form to confirmation to dashboard without anyone touching it.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container"><strong>Souheil Jadallah</strong> · Software Engineering Co-op, University of Guelph · Ontario Public Service · Fall 2026</div>
+  </footer>
+  <button class="back-top" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>

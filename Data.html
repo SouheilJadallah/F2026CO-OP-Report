@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Term in Data · Souheil Jadallah's F2026 Co-op Report</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="progress"></div>
+
+  <header class="site-header">
+    <nav class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">SJ</span>
+        <span>F2026 Co-op Report<small>Souheil Jadallah</small></span>
+      </a>
+      <button class="menu-btn" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="data.html">My Term in Data</a></li>
+        <li><a href="goals.html">Goals</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero small">
+    <div class="container">
+      <span class="eyebrow anim">My Term in Data</span>
+      <h1 class="anim a2">My term in data</h1>
+      <p class="lead anim a3">I tracked every ticket I worked on this term and built a Power BI report to show how my workload grew from September to December.</p>
+    </div>
+    <div class="road"></div>
+  </section>
+
+  <section>
+    <div class="container content" style="max-width:960px">
+
+      <div class="block reveal">
+        <h3>At a glance</h3>
+        <div class="kpis">
+          <div class="kpi"><div class="num" data-count="59">0</div><div class="label">Tasks completed</div></div>
+          <div class="kpi"><div class="num" data-count="23">0</div><div class="label">Flows built or fixed</div></div>
+          <div class="kpi"><div class="num" data-count="36">0</div><div class="label">SharePoint sites built or fixed</div></div>
+          <div class="kpi"><div class="num" data-count="244" data-suffix=" hrs">0</div><div class="label">Est. time saved per month</div></div>
+        </div>
+      </div>
+
+      <div class="block reveal">
+        <h3>Tickets by month</h3>
+        <div class="chart" style="margin-top:10px">
+          <div class="bar-col"><div class="bar-val">8</div><div class="bar" data-value="8"></div></div>
+          <div class="bar-col"><div class="bar-val">13</div><div class="bar" data-value="13"></div></div>
+          <div class="bar-col"><div class="bar-val">20</div><div class="bar peak" data-value="20"></div></div>
+          <div class="bar-col"><div class="bar-val">18</div><div class="bar" data-value="18"></div></div>
+        </div>
+        <div class="bar-labels"><span>September</span><span>October</span><span>November</span><span>December</span></div>
+      </div>
+
+      <div class="block reveal">
+        <h3>What the dashboard shows</h3>
+        <ul class="month-list">
+          <li><div class="m">November<span>20</span></div><div>My busiest month. By November I knew SharePoint, Power Automate and Power BI well, and I understood how the team worked. That let me handle several requests at once and close them faster. My main projects were also in full swing alongside regular support requests.</div></li>
+          <li><div class="m">December<span>18</span></div><div>Almost as busy as November, even though December had fewer working days because of the holiday break and the end of my term. Most of my time went to finishing open requests, wrapping up my projects, and handing work off before I left.</div></li>
+          <li><div class="m">October<span>13</span></div><div>Up from 8 in September. With onboarding done, I started taking requests on my own and needed less guidance. I also got faster as I learned the tools and the team's processes.</div></li>
+          <li><div class="m">September<span>8</span></div><div>My first month. Most of my time went to onboarding: getting access to systems, learning OPS tools and processes, and setting my learning goals. I handled fewer tickets while I got up to speed.</div></li>
+        </ul>
+        <p style="margin-top:18px">My workload went up 2.5 times from September to November. That steady rise shows how quickly I went from learning the job to working on my own.</p>
+      </div>
+
+      <div class="reveal">
+        <h3 style="font-size:24px;margin-bottom:16px">How I built it</h3>
+        <div class="how">
+          <div class="card"><h3>The data</h3><p>A SharePoint list called <strong>Work Log</strong> with Title, Date, Type, Tool, Hours, Stakeholder and Outcome.</p></div>
+          <div class="card"><h3>The report</h3><p>Power BI Desktop connects to the list. I published it to my workspace and added it here with the Power BI web part.</p></div>
+          <div class="card"><h3>Backup</h3><p>Viewers may need a Power BI licence, so there is also a screenshot of the dashboard.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container"><strong>Souheil Jadallah</strong> · Software Engineering Co-op, University of Guelph · Ontario Public Service · Fall 2026</div>
+  </footer>
+  <button class="back-top" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>

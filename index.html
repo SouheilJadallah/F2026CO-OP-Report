@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home · Souheil Jadallah's F2026 Co-op Report</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="progress"></div>
+
+  <header class="site-header">
+    <nav class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">SJ</span>
+        <span>F2026 Co-op Report<small>Souheil Jadallah</small></span>
+      </a>
+      <button class="menu-btn" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="data.html">My Term in Data</a></li>
+        <li><a href="goals.html">Goals</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <span class="eyebrow anim">Work Term 1 · Fall 2026</span>
+      <h1 class="anim a2">Keeping Ontario's <span class="hl">highways and bridges</span> on track, one tool at a time.</h1>
+      <p class="lead anim a3">Four months as a Junior Technical Analyst with the Ontario Public Service, building SharePoint, Power Automate and Power BI solutions for the Ministry of Transportation.</p>
+      <div class="stats anim a4">
+        <div class="stat"><div class="num" data-count="4">0</div><div class="label">months</div></div>
+        <div class="stat"><div class="num" data-count="3">0</div><div class="label">Power Platform tools</div></div>
+        <div class="stat"><div class="num" data-count="5">0</div><div class="label">learning goals</div></div>
+        <div class="stat"><div class="num" data-count="2">0</div><div class="label">major projects</div></div>
+      </div>
+    </div>
+    <div class="road"></div>
+  </section>
+
+  <!-- 01 + 02 -->
+  <section>
+    <div class="container grid-2">
+      <div class="reveal">
+        <div class="kicker">01</div>
+        <h2>Hi, I'm Souheil.</h2>
+        <p class="strong-lead">This fall I joined the Ontario Public Service to help the team that plans how the province looks after its highways and bridges.</p>
+        <p>My two biggest projects were <strong>AMB Allocations</strong> and <strong>MSHO Exemptions</strong>, and along the way I built and fixed SharePoint sites, automated repeated work with Power Automate, and made Power BI dashboards.</p>
+        <p>This page covers what I built, what I learned, and how I did against the five goals I set in September.</p>
+      </div>
+      <div class="reveal d2">
+        <div class="kicker">02</div>
+        <h2>The employer</h2>
+        <div class="org">
+          <div class="org-name">Ontario Public Service</div>
+          <p class="muted">Digital Solutions Branch, Labour and Transportation I&amp;IT Cluster. The technology team behind ministries like the Ministry of Transportation (MTO). Office: St. Catharines, Ontario.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 What I did -->
+  <section class="section-dark">
+    <div class="container">
+      <div class="reveal">
+        <div class="kicker">03</div>
+        <h2>What I did</h2>
+      </div>
+      <div class="grid-cards">
+        <article class="card reveal">
+          <h3>AMB Allocations</h3>
+          <div class="tags"><span class="tag">SharePoint</span><span class="tag">Power Automate</span><span class="tag">Microsoft PowerPoint</span></div>
+          <p>Created a new working site for the TIMD division in the Ministry of Transportation. This site is an Allocation working hub.</p>
+          <div class="mini-title">About this site</div>
+          <p>This site is the first stop for anyone looking for information on asset management planning for Ontario's highways and bridges. It has two main purposes:</p>
+          <p><strong>1. Ministry-wide information hub.</strong> Anyone in the ministry can come here to learn what our team offers and how we can support their work. Start here for an overview of our services, resources and educational videos. If you need more detailed materials, advice or support, contact us directly and we'll be happy to help.</p>
+          <p><strong>2. Allocation working group space.</strong> For members of the Allocation Working Group (AWG), this is the central place for allocation decisions, plans and discussions. It keeps all related materials and upcoming events in one place, so the process stays transparent and everyone is working from the same up-to-date information.</p>
+          <div class="mini-title">How this site was built</div>
+          <ul>
+            <li><strong>SharePoint</strong> holds the pages, document libraries and lists that store our materials, decisions and events.</li>
+            <li><strong>Power Automate</strong> runs automated flows behind the scenes, such as [sending notifications when new materials are posted / routing inquiries to the team]. This cuts down on manual work and keeps the content current.</li>
+          </ul>
+        </article>
+
+        <article class="card reveal d2">
+          <h3>MSHO Exemptions</h3>
+          <div class="tags"><span class="tag">SharePoint</span><span class="tag">Power Automate</span><span class="tag">Power BI</span></div>
+          <p>This site manages exemption requests for road projects under the Ministry of Transportation. It gives ministries one simple way to submit a request, and gives our team a clear, automated process for tracking each one from start to finish.</p>
+          <div class="mini-title">How it works</div>
+          <ul>
+            <li><strong>Submit a request.</strong> Ministries that need an exemption for a road project fill out the online form.</li>
+            <li><strong>Get confirmation.</strong> Once the form is submitted, an email confirms that the application was received.</li>
+            <li><strong>Automatic processing.</strong> Each application is read automatically and filed in the right place: its details go into a SharePoint list, and any attached documents go into the document library.</li>
+            <li><strong>Deadline reminders.</strong> Reminder emails go out automatically as due dates get close, so nothing is missed.</li>
+            <li><strong>Live dashboard.</strong> A Power BI dashboard updates automatically, so everyone can see the status of exemption requests at a glance.</li>
+          </ul>
+          <div class="mini-title">How this site was built</div>
+          <ul>
+            <li><strong>SharePoint</strong> stores the applications in a list and their documents in a document library.</li>
+            <li><strong>Power Automate</strong> runs the flows that send the confirmation email, file each application in the right list and library, and send the two sets of due-date reminders.</li>
+            <li><strong>Power BI</strong> turns the application data into a dashboard that refreshes automatically.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 data + 05 learned -->
+  <section>
+    <div class="container grid-2">
+      <div class="reveal">
+        <div class="kicker">04</div>
+        <h2>My term in data</h2>
+        <p>I tracked every ticket I worked on and built a Power BI dashboard about it: 59 tickets from September to December, with my busiest month in November at 20.</p>
+        <p>See the <a href="data.html"><strong>My Term in Data</strong></a> page for the full dashboard.</p>
+        <div class="chart-wrap" style="margin-top:24px">
+          <div class="chart-title">Tickets by month</div>
+          <div class="chart">
+            <div class="bar-col"><div class="bar-val">8</div><div class="bar" data-value="8"></div></div>
+            <div class="bar-col"><div class="bar-val">13</div><div class="bar" data-value="13"></div></div>
+            <div class="bar-col"><div class="bar-val">20</div><div class="bar peak" data-value="20"></div></div>
+            <div class="bar-col"><div class="bar-val">18</div><div class="bar" data-value="18"></div></div>
+          </div>
+          <div class="bar-labels"><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div>
+        </div>
+      </div>
+      <div class="reveal d2">
+        <div class="kicker">05</div>
+        <h2>What I learned</h2>
+        <div class="card">
+          <h3>From the classroom</h3>
+          <div class="tags"><span class="tag">CIS*2750</span><span class="tag">CIS*2250</span><span class="tag">CIS*3490</span><span class="tag">STAT*2040</span></div>
+          <p>CIS*2750 Software Systems Development and Integration, CIS*2250 Software Design II, CIS*3490 Algorithms and STAT*2040 Statistics taught me to plan before building, test my work, read data carefully and break big problems into smaller steps.</p>
+        </div>
+        <div class="card" style="margin-top:20px">
+          <h3>On the job</h3>
+          <p>SharePoint, Power Automate, Power BI, requirements gathering and working in government IT. I also built soft skills: communicating clearly with users and stakeholders, managing my time across several requests, working on a team in a large organization, and asking the right questions before I build.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 + 07 -->
+  <section class="section-dark">
+    <div class="container" style="max-width:900px">
+      <div class="reveal">
+        <div class="kicker">06</div>
+        <h2>Conclusion</h2>
+        <div class="quote">Good tools don't just save time. They make public work clearer for everyone.</div>
+        <p class="muted">At the start of the term I was still learning how SharePoint, Power Automate and Power BI fit together. By the end I was building complete solutions like AMB Allocations and MSHO Exemptions, where forms, flows and dashboards work together for real users across the ministry. Next, I want to keep building on these skills and take on larger projects where I design the whole system from the start.</p>
+      </div>
+      <div class="reveal" style="margin-top:60px">
+        <div class="kicker">07</div>
+        <h2>Thank you</h2>
+        <p class="muted">Thank you to Margarita, Nathan, and everyone in the Digital Solutions Branch who answered my questions, reviewed my work and trusted me with real projects this term.</p>
+        <p style="margin-top:24px;font-weight:700;color:var(--amber)">Thanks for reading.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container"><strong>Souheil Jadallah</strong> · Software Engineering Co-op, University of Guelph · Ontario Public Service · Fall 2026</div>
+  </footer>
+  <button class="back-top" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
